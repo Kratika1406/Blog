@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Creative Blog</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header>
+  <h1>MyBlog</h1>
+  <nav>
+    <a href="#">Home</a>
+    <a href="#blog">Blog</a>
+    <a href="#">Contact</a>
+  </nav>
+</header>
+
+<p class="badge">🚀 Tech • Ideas • Creativity</p>
+
+<section class="hero">
+  <h2>Where Ideas Compile into Reality</h2>
+  <p>Not just blogs — experiences you scroll through ✨</p>
+
+  <div class="hero-buttons">
+  <button class="primary-btn">Start Exploring</button>
+  <button class="secondary-btn">Read Blogs</button>
+</div>
+</section>
+
+
+
+<section class="container" id="blog">
+  <div class="blog-grid">
+
+    <div class="card" onclick="openModal('Post 1','This is a detailed blog post...')">
+      <img src="https://images.pexels.com/photos/29445973/pexels-photo-29445973.jpeg?cs=srgb&dl=pexels-peaky-29445973.jpg&fm=jpg">
+      <h3>Why Beginners Quit Coding</h3>
+      <p>Discover the common reasons why many beginners give up on learning to code and how to avoid them.</p>
+    </div>
+
+    <div class="card" onclick="openModal('Post 2','Another detailed content...')">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTBctLRh0DnbeaDAZZQPQyAYoalKC5B2LVw2GV4SpcEfTaUu_ZP-pGTBCw&s">
+      <h3>How to Build a Successful Tech Career</h3>
+      <p>Explore the key steps and strategies for building a rewarding career in the tech industry.</p>
+    </div>
+
+  </div>
+</section>
+
+<div class="modal" id="modal">
+  <div class="modal-content">
+    <span class="close" onclick="closeModal()">&times;</span>
+    <h2 id="modal-title"></h2>
+    <p id="modal-text"></p>
+  </div>
+</div>
+
+
+<div class="subscribe">
+  <h3>Subscribe to Our Newsletter</h3>
+  <p>Get the latest blog posts delivered straight to your inbox.</p>
+  <form id="subscribe-form">
+    <input type="email" placeholder="Enter your email" required>
+    <button type="submit">Subscribe</button>
+  </form>
+
+  
+
+  </div>
+</div>
+
+<footer>
+  <p>Made with ❤️ | Your Blog</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
